@@ -10,11 +10,13 @@ Matrix factorization algorithms are used to decompose a matrix into a product of
 
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/fig11.png)
 
-To find these two matrices a cost function is optimized. It has two terms. The first terms measures the discrepancy between X and it's approximation by U@V via the L2 norm. The second term is a regularization term that encourages the sparsity of U components via a L0 penalty that puts a penalty on each neuron that is added to an ensemble. 
+To find these two matrices a cost function is optimized. It has two terms. The first terms measures the discrepancy between X and it's approximation by U@V via the L2 norm. The second term is a regularization term that encourages the sparsity of U components via a L0 penalty that puts a penalty $lambda$ on each neuron that is added to an ensemble. 
 
 \begin{equation} 
     \text{Cost} = \|| X - U\cdot V\||^2 + \lambda \||U\||_0  
 \end{equation}
+
+
 
 
 
