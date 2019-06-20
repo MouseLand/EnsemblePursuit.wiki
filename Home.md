@@ -20,7 +20,7 @@ To fit an ensemble for $u$ and $v$ model we begin with a seed neuron (see sectio
 
 
 \begin{equation}
-    \Delta_j = \frac{\max\left(0, x_{j}v )^2}{\||v\||^2} - \lambda \label{delta_cost}
+    \Delta_j = \frac{\max(0, x_{j}v )^2}{\||v\||^2} - \lambda \label{delta_cost}
 \end{equation}
 
 
