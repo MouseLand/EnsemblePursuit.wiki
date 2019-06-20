@@ -16,15 +16,26 @@ To find these two matrices a cost function is optimized. It has two terms. The f
     \text{Cost} = \|| X - U\cdot V\||^2 + \lambda \||U\||_0  
 \end{equation}
 
-To fit an ensemble for $u$ and $v$ model we begin with a seed neuron (see section on how the seed is selected below), initialize the vector $v$ to the time course of that neuron and add a neuron to the ensemble that decreases the cost delta by a maximal amount. This makes the algorithm that we use to fit the model greedy. The formula for the cost delta is given below.
+To fit an ensemble for $u$ and $v$ model we begin with a seed neuron (see section on how the seed is selected below), initialize the vector $v$ to the time course of that neuron and add a neuron to the ensemble that decreases the cost delta by a maximal amount. This makes the algorithm that we use to fit the model greedy. The formula for the cost delta is given below and it is just the derivative of the cost function with respect to u.
 
 
 \begin{equation}
     \Delta_j = \frac{\max(0, x_{j}v )^2}{\||v\||^2} - \lambda \label{delta_cost}
 \end{equation}
 
+After adding the neuron to the ensemble we update v as an average time course of the neurons in the ensemble so far and keep adding new neurons until the regularization term begins to dominate and adding new neurons to the ensemble no longer decreases the cost. At that point we compute the intensities of $u$ as a 
 
+\[
+    u_j = \frac{\max(0, v_{j}x)}{\||\v\||^2}
+\]
 
+After fitting one ensemble the next ensembles are fit from the residual of subtracting the approximation u@v from X.
+
+\[
+X_{res}=X-u\cdot v
+\]
+
+Below we go into the mechanics of the code used to implement the algorithm in Numpy and PyTorch (for GPU's). There are some computational tricks that we use to speed up the algorithm that will be explained below. 
 
 
 
