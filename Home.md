@@ -25,15 +25,15 @@ To fit an ensemble for $u$ and $v$ model we begin with a seed neuron (see sectio
 
 After adding the neuron to the ensemble we update v as an average time course of the neurons in the ensemble so far and keep adding new neurons until the regularization term begins to dominate and adding new neurons to the ensemble no longer decreases the cost. At that point we compute the intensities of $u$ as a 
 
-\[
+\begin{equation}
     u_j = \frac{\max(0, v_{j}x)}{\||\v\||^2}
-\]
+\end{equation}
 
 After fitting one ensemble the next ensembles are fit from the residual of subtracting the approximation u@v from X.
 
-\[
+\begin{equation}
 X_{res}=X-u\cdot v
-\]
+\end{equation}
 
 Below we go into the mechanics of the code used to implement the algorithm in Numpy and PyTorch (for GPU's). There are some computational tricks that we use to speed up the algorithm that will be explained below. 
 
