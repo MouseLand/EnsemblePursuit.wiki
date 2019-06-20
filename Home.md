@@ -37,5 +37,9 @@ X_{res}=X-u\cdot v
 
 Below we go into the mechanics of the code used to implement the algorithm in Numpy and PyTorch (for GPU's). There are some computational tricks that we use to speed up the algorithm that will be explained below. 
 
+### Speeding up the algorithm via pre-computing C
 
+
+
+### Selecting a seed
 
