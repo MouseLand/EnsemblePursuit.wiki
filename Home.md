@@ -18,15 +18,9 @@ To find these two matrices a cost function is optimized. It has two terms. The f
 
 To fit an ensemble for $u$ and $v$ model we begin with a seed neuron (see section on how the seed is selected below), initialize the vector $v$ to the time course of that neuron and add a neuron to the ensemble that decreases the cost delta by a maximal amount. This makes the algorithm that we use to fit the model greedy. The formula for the cost delta is given below.
 
-\DeclareMathOperator*{\argmax}{arg\,max}
-\DeclareMathOperator*{\argmin}{arg\,min}
-
-\newcommand{\vv}{\vec{v}}
-\newcommand{\vx}{\vec{x}}
-\newcommand{\vu}{\vec{u}}
 
 \begin{equation}
-    \Delta_j = \frac{\max\left(0, \vx_j^\top \vv \right)^2}{\|\vv\|^2} - \lambda \label{delta_cost}
+    \Delta_j = \frac{\max\left(0, x_{j}v )^2}{\||v\||^2} - \lambda \label{delta_cost}
 \end{equation}
 
 
