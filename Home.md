@@ -23,7 +23,7 @@ To fit an ensemble for $u$ and $v$ model we begin with a seed neuron (see sectio
     \Delta_j = \frac{\max(0, x_{j}v )^2}{\||v\||^2} - \lambda \label{delta_cost}
 \end{equation}
 
-After adding the neuron to the ensemble we update v as an average time course of the neurons in the ensemble so far and keep adding new neurons until the regularization term begins to dominate and adding new neurons to the ensemble no longer decreases the cost. At that point we compute the intensities of $u$ as a 
+After adding the neuron to the ensemble we update v as an average time course of the neurons in the ensemble so far and keep adding new neurons until the regularization term begins to dominate and adding new neurons to the ensemble no longer decreases the cost. At that point we compute the intensities of $u$, but only for the neurons in the ensemble. For neurons not in the ensemble $u_j$ is zero. 
 
 \begin{equation}
     u_j = \frac{\max(0, v_{j}x)}{\||v\||^2}
