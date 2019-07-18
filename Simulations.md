@@ -1,8 +1,12 @@
-# Initial simulations (50 neurons,50 timepoints,25 components)
+#Algorithm and code for simulating the data
+
+The weights of $U$ were non-zero with a probability of 25\% and these non-zero weights were drawn from a Gaussian distribution with mean 2 and standard deviation 1. All the elements of $V$ were drawn from a Gaussian distribution of mean 0 and standard deviation 1. We define $X_\text{synthetic} = UV^\top$. We zscored the matrix prior to fitting the model. We ran ensemble pursuit on this dataset with 25 components and compared the $U_\text{approx}$ to the original $U$.
+
+#Initial simulations (50 neurons,50 timepoints,25 components)
 
 Here we investigate the effectiveness of the Ensemble Pursuit algorithm to recover ensembles from simulated data where the ground truth is known by design.
 
-We simulated synthetic data to see how well ensemble pursuit recovered the original sparse weights $U$. The synthetic data for this first experiment consisted of **25** sparse components $U$ with **50 weights** each, which represent the neural weights and **25** dense components $V$ with **50 time points**. The weights of $U$ were non-zero with a probability of 25\% and these non-zero weights were drawn from a Gaussian distribution with mean 2 and standard deviation 1. All the elements of $V$ were drawn from a Gaussian distribution of mean 0 and standard deviation 1. We define $X_\text{synthetic} = UV^\top$. We zscored the matrix prior to fitting the model. We ran ensemble pursuit on this dataset with 25 components and compared the $U_\text{EP}$ to the original $U$.
+We simulated synthetic data to see how well ensemble pursuit recovered the original sparse weights $U$. The synthetic data for this first experiment consisted of **25** sparse components $U$ with **50 weights** each, which represent the neural weights and **25** dense components $V$ with **50 time points**. 
 
 Here are the three top recovered $u$ vectors from $U$. The first component is a giant component that puts weights on all the neurons.
 
@@ -21,4 +25,8 @@ We found that the correlation between these matrices was XXX, suggesting that th
 # What if we reduce the number of components in EnsemblePursuit?
 
 # Other models: PCA
+
+We simulated an identical U and V to the EnsemblePursuit initial simulations at the beginning of the page and recovered U and V via PCA. We fit a model with 25 components to a matrix of 50 neurons by 50 time points. 
+
+The top 3 U components are shown in the following figure. 
 
