@@ -28,5 +28,10 @@ We found that the correlation between these matrices was XXX, suggesting that th
 
 We simulated an identical U and V to the EnsemblePursuit initial simulations at the beginning of the page and recovered U and V via PCA. We fit a model with 25 components to a matrix of 50 neurons by 50 time points. 
 
-The top 3 U components are shown in the following figure. 
+The top 3 U components are shown in the following figure.
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/UsPCA.png) 
+
+The correlations between components within the original data, the fitted components and the correlations between fitted components and the original components are shown below.
+
+
 
