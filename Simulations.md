@@ -17,3 +17,8 @@ For these simulation parameters we made plots of correlations between components
 The original $V$'s matched to their closest approximation from the fitted $V$'s are plotted in the figure below. 
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/TimeSeriesEP.png)
 We found that the correlation between these matrices was XXX, suggesting that the weights were sufficiently recovered. 
+
+# What if we reduce the number of components in EnsemblePursuit?
+
+# Other models: PCA
+
