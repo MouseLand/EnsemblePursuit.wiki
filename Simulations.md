@@ -6,11 +6,11 @@ We simulated synthetic data to see how well ensemble pursuit recovered the origi
 
 Here are the three top recovered $u$ vectors from $U$. The first component is a giant component that puts weights on all the neurons.
 
-https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/Us2.png
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/Us2.png)
 
 This can be explained by the large correlations between neurons in the correlation matrix.
 
-![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/neuron_correlations.png)
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/corrs2.png)
 
 For these simulation parameters we made plots of correlations between components in the original and recovered data and cross-correlations between these two. 
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/corrsEP.png)
