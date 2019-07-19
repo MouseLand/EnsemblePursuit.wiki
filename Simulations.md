@@ -4,7 +4,8 @@ We simulated two random matrices $U$ and $V$ for testing algorithms, namely if $
 
 The code for simulating the data is given below:
 
-``` def simulate_data(self,nr_components,nr_timepoints,nr_neurons):
+``` 
+def simulate_data(self,nr_components,nr_timepoints,nr_neurons):
         zeros_for_U=np.random.choice([0,1], nr_neurons*nr_components, p=[0.75, 0.25]).reshape((nr_neurons,nr_components))
         U=np.random.normal(loc=2,scale=1,size=(nr_neurons,nr_components))
         U=np.abs(U*zeros_for_U)
