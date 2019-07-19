@@ -1,6 +1,6 @@
 # Algorithm and code for simulating the data
 
-We simulated two random matrices U and V for testing algorithms, namely if U and V could be recovered by different matrix factorization techniques from the matrix multiple $U@V$. The weights of $U$ were non-zero with a probability of 25\% and these non-zero weights were drawn from a Gaussian distribution with mean 2 and standard deviation 1. All the elements of $V$ were drawn from a Gaussian distribution of mean 0 and standard deviation 1. We define $X_\text{synthetic} = UV^\top$. We zscored the matrix prior to fitting the model. We ran ensemble pursuit on this dataset with 25 components and compared the $U_\text{approx}$ to the original $U$.
+We simulated two random matrices $U$ and $V$ for testing algorithms, namely if $U$ and $V$ could be recovered by different matrix factorization techniques from the matrix multiple $U@V$. The weights of $U$ were non-zero with a probability of 25\% and these non-zero weights were drawn from a Gaussian distribution with mean 2 and standard deviation 1. All the elements of $V$ were drawn from a Gaussian distribution of mean 0 and standard deviation 1. We define $X_\text{synthetic} = UV^\top$. We zscored the matrix prior to fitting the model. We ran ensemble pursuit on this dataset with 25 components and compared the $U_\text{approx}$ to the original $U$.
 
 # Initial simulations (50 neurons,50 timepoints,25 components)
 
