@@ -59,12 +59,12 @@ Here are the sparsePCA fits to simulated data with the same set up as the experi
 
 The top 3 u vectors:
 
-![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparseNMF_Us.png)
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/NMF_Us.png)
 
 The correlations between the original factors, the fitted factors and between original factors and fitted factors:
-![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparseNMF_corrs.png)
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/NMF_corrs.png)
 The original time courses of $V$ (blue) and fitted time courses (orange):
-![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparseNMF_factors.png)
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/NMF_factors.png)
 
  
 
