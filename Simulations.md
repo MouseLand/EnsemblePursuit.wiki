@@ -32,6 +32,6 @@ The top 3 U components are shown in the following figure.
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/UsPCA.png) 
 
 The correlations between components within the original data, the fitted components and the correlations between fitted components and the original components are shown below.
-
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/PCA_corrs.png)
 
 
