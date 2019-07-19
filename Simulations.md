@@ -55,7 +55,7 @@ The original time courses of $V$ (blue) and fitted time courses (orange):
 
 # NMF
 
-Here are the sparsePCA fits to simulated data with the same set up as the experiments at the top of the page.
+Here are the NMF fits to simulated data with the same set up as the experiments at the top of the page. We subtracted the minimum of the data from the data matrix to ensure that the entries are non-negative.
 
 The top 3 u vectors:
 
@@ -65,6 +65,19 @@ The correlations between the original factors, the fitted factors and between or
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/NMF_corrs.png)
 The original time courses of $V$ (blue) and fitted time courses (orange):
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/NMF_factors.png)
+
+# Latent Dirichlet Allocation
+
+Here are the LDA fits to simulated data with the same set up as the experiments at the top of the page. We subtracted the minimum of the data from the data matrix to ensure that the entries are non-negative.
+
+The top 3 u vectors:
+
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/LDA_Us.png)
+
+The correlations between the original factors, the fitted factors and between original factors and fitted factors:
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/LDA_corrs.png)
+The original time courses of $V$ (blue) and fitted time courses (orange):
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/LDA_factors.png)
 
  
 
