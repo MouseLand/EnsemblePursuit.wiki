@@ -40,4 +40,17 @@ The top 3 U components are shown in the following figure.
 The correlations between components within the original data, the fitted components and the correlations between fitted components and the original components are shown below.
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/PCA_corrs.png)
 
+# SparsePCA
+
+Here are the sparsePCA fits to simulated data with the same set up as the experiments at the top of the page.
+
+The top 3 u vectors:
+
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparsePCA_Us.png)
+
+The correlations between the original factors, the fitted factors and between original factors and fitted factors:
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparsePCA_corrs.png)
+The original time courses of $V$ (blue) and fitted time courses (orange):
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparsePCA_factors.png) 
+
 
