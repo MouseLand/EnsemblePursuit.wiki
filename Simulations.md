@@ -53,6 +53,20 @@ The correlations between the original factors, the fitted factors and between or
 The original time courses of $V$ (blue) and fitted time courses (orange):
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparsePCA_factors.png)
 
+# ICA
+
+Here are the ICA fits to simulated data with the same set up as the experiments at the top of the page.
+
+The top 3 u vectors:
+
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/ICCA_Us.png)
+
+The correlations between the original factors, the fitted factors and between original factors and fitted factors:
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/ICA_corrs.png)
+The original time courses of $V$ (blue) and fitted time courses (orange):
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/ICA_factors.png)
+
+
 # NMF
 
 Here are the NMF fits to simulated data with the same set up as the experiments at the top of the page. We subtracted the minimum of the data from the data matrix to ensure that the entries are non-negative.
