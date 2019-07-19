@@ -24,6 +24,12 @@ We found that the correlation between these matrices was XXX, suggesting that th
 
 # What if we reduce the number of components in EnsemblePursuit?
 
+When we reduce the number of components used to generate the data to 5, the reconstruction is near perfect.
+
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/small_factors.png)
+
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/small_corrs.png)
+
 # Other models: PCA
 
 We simulated an identical U and V to the EnsemblePursuit initial simulations at the beginning of the page and recovered U and V via PCA. We fit a model with 25 components to a matrix of 50 neurons by 50 time points. 
