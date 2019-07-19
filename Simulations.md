@@ -22,6 +22,8 @@ The original $V$'s matched to their closest approximation from the fitted $V$'s 
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/TimeSeriesEP.png)
 We found that the correlation between these matrices was XXX, suggesting that the weights were sufficiently recovered. 
 
+The variance explained by the model averaged over neurons was 0.89.
+
 # What if we reduce the number of components in EnsemblePursuit?
 
 When we reduce the number of components used to generate the data to 5, the reconstruction is near perfect.
@@ -40,6 +42,8 @@ The top 3 U components are shown in the following figure.
 The correlations between components within the original data, the fitted components and the correlations between fitted components and the original components are shown below.
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/PCA_corrs.png)
 
+The variance explained by the model averaged over neurons was 1.0.
+
 # SparsePCA
 
 Here are the sparsePCA fits to simulated data with the same set up as the experiments at the top of the page.
@@ -52,6 +56,8 @@ The correlations between the original factors, the fitted factors and between or
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparsePCA_corrs.png)
 The original time courses of $V$ (blue) and fitted time courses (orange):
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/sparsePCA_factors.png)
+
+The variance explained by the model averaged over neurons was 0.87.
 
 # ICA
 
@@ -66,6 +72,8 @@ The correlations between the original factors, the fitted factors and between or
 The original time courses of $V$ (blue) and fitted time courses (orange):
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/ICA_factors.png)
 
+The variance explained averaging over neurons was 1.0.
+
 
 # NMF
 
@@ -79,6 +87,8 @@ The correlations between the original factors, the fitted factors and between or
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/NMF_corrs.png)
 The original time courses of $V$ (blue) and fitted time courses (orange):
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/NMF_factors.png)
+
+The variance explained by the model averaged over neurons was 0.96.
 
 # Latent Dirichlet Allocation
 
