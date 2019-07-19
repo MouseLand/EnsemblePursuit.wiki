@@ -59,7 +59,7 @@ Here are the ICA fits to simulated data with the same set up as the experiments 
 
 The top 3 u vectors:
 
-![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/ICCA_Us.png)
+![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/ICA_Us.png)
 
 The correlations between the original factors, the fitted factors and between original factors and fitted factors:
 ![](https://github.com/mariakesa/EnsemblePursuit/blob/master/Figures/ICA_corrs.png)
