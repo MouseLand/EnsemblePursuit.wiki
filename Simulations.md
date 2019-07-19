@@ -13,7 +13,8 @@ The code for simulating the data is given below:
         X=self.zscore(X)
         self.U_orig=U
         self.V_orig=V
-        return X```
+        return X
+```
 
 # Initial simulations (50 neurons,50 timepoints,25 components)
 
