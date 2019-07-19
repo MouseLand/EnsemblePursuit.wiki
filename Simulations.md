@@ -2,6 +2,18 @@
 
 We simulated two random matrices $U$ and $V$ for testing algorithms, namely if $U$ and $V$ could be recovered by different matrix factorization techniques from the matrix multiple $U@V$. The weights of $U$ were non-zero with a probability of 25\% and these non-zero weights were drawn from a Gaussian distribution with mean 2 and standard deviation 1. All the elements of $V$ were drawn from a Gaussian distribution of mean 0 and standard deviation 1. We define $X_\text{synthetic} = UV^\top$. We zscored the matrix prior to fitting the model. We ran ensemble pursuit on this dataset with 25 components and compared the $U_\text{approx}$ to the original $U$.
 
+The code for simulating the data is given below:
+` def simulate_data(self,nr_components,nr_timepoints,nr_neurons):
+        zeros_for_U=np.random.choice([0,1], nr_neurons*nr_components, p=[0.75, 0.25]).reshape((nr_neurons,nr_components))
+        U=np.random.normal(loc=2,scale=1,size=(nr_neurons,nr_components))
+        U=np.abs(U*zeros_for_U)
+        V=np.random.normal(loc=0,scale=1,size=(nr_components,nr_timepoints))
+        X=U@V
+        X=self.zscore(X)
+        self.U_orig=U
+        self.V_orig=V
+        return X`
+
 # Initial simulations (50 neurons,50 timepoints,25 components)
 
 Here we investigate the effectiveness of the Ensemble Pursuit algorithm to recover ensembles from simulated data where the ground truth is known by design.
