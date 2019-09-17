@@ -42,9 +42,9 @@ Below we go into the mechanics of the code used to implement the algorithm in Nu
 
 ### Selecting a seed
 
-###Optimizing computing X@X.T
+### Optimizing computing X@X.T
 
-We need to compute X@X.T at each iteration to choose the seed and select neurons to populate the ensembles. The cost of computing X@X.T is O(n**3). We can make it faster by exploiting the fact that we subtract a rank 1 matrix from X at each iteration. This brings the cost down to O(n**2). Below we derive the update equations for X@X.T.
+We need to compute $XX^T$ at each iteration to choose the seed and select neurons to populate the ensembles. The cost of computing $XX^T$ is $O(n^3)$. We can make it faster by exploiting the fact that we subtract a rank 1 matrix from X at each iteration. This brings the cost down to $O(n^2)$. Below we derive the update equations for $XX^T$.
 
 \begin{equation}
 C_{0}=XX^T 
