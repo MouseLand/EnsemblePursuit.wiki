@@ -40,6 +40,25 @@ Below we go into the mechanics of the code used to implement the algorithm in Nu
 ### Speeding up the algorithm via pre-computing C
 
 
-
 ### Selecting a seed
+
+###Optimizing computing X@X.T
+
+We need to compute X@X.T at each iteration to choose the seed and select neurons to populate the ensembles. The cost of computing X@X.T is O(n**3). We can make it faster by exploiting the fact that we subtract a rank 1 matrix from X at each iteration. This brings the cost down to O(n**2). Below we derive the update equations for X@X.T.
+
+\begin{equation}
+C_{0}=XX^T 
+\end{equation}
+
+\begin{equation}
+X_{1}=X_{0}-uv^T
+\end{equation}
+
+\begin{equation}
+C_{1}=(X_{0}-uv^T)(X_{0}-uv^T)^T=C_{0}+uv^T(uv^T)^T-uv^TX_{0}-X_{0}(uv)^T=C_{0}+u(v^Tv)u^T-uv^TX_{0}^T-X_{0}(uv^T)^T
+\end{equation}
+
+Computing $C_{1}$ has complexity O(n**2). The cost is dominated by the $uv^TX_{0}^T$ term. 
+
+
 
